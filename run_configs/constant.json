@@ -1,0 +1,56 @@
+{
+  "device": "mps",
+  "guard": {
+    "dataset_info_sha256": "b8ff2d68ad911001ee174e7749dc619b73b471d0f912b6d125fe2fd101b26042",
+    "hyperparameters": {
+      "augmentation": "none",
+      "batch_size": 16,
+      "epochs": 30,
+      "final_lr_fraction": 1.0,
+      "learning_rate": 0.0001,
+      "loss": "cross_entropy",
+      "min_macro_f1_delta": 0.005,
+      "num_workers": 0,
+      "optimizer": "AdamW",
+      "patience": 30,
+      "schedule": "constant",
+      "weight_decay": 0.0001
+    },
+    "initialization": "fresh",
+    "manifest_sha256": "7b6a0922b764a59c27aaaabbe615439376bed03ad058ca43d4caad7064fa9aa8",
+    "model_name": "resnet18",
+    "model_report": {
+      "architecture": "torchvision ResNet-18",
+      "checkpoint_manifest_path": null,
+      "checkpoint_manifest_verified": null,
+      "checkpoint_manifest_warning": null,
+      "classifier_replacement": "512->2 newly initialized linear layer",
+      "loaded_backbone_tensors": 0,
+      "missing_keys": [],
+      "model": "resnet18",
+      "source": "fresh random initialization (seeded by the training notebook)",
+      "source_accuracy": "not applicable",
+      "source_backbone_tensors": 0,
+      "source_checkpoint_sha256": null,
+      "stem_adaptation": "native random 3->20 channel replacement convolution",
+      "total_parameters": 11230850,
+      "trainable_parameters": 11230850,
+      "unexpected_keys": []
+    },
+    "objective": "ad_binary_classification",
+    "preprocessing_sha256": "98c860f29ed76be2ceb987ea56f781473f84990b1ff9aa3b31a9c1707713cf21",
+    "protocol_version": "aoe-2d-classroom-swappable-v2",
+    "seed": 1102,
+    "split_sha256": "a83c448381282fca550a17864accc26a5b912895945e7c1462d94213d9b94e7a"
+  },
+  "notebook_sha256": "a782f37a7ccb42d94d98cc1b936c81d86122f54dcf99079c9f39e22b7c9d30bb",
+  "os": "macOS-13.4-arm64-arm-64bit",
+  "packages": {
+    "numpy": "1.26.4",
+    "pandas": "3.0.6",
+    "scikit-learn": "1.10.0",
+    "torch": "2.5.1",
+    "torchvision": "0.20.1"
+  },
+  "python": "3.12.14"
+}
