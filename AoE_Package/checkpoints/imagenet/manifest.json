@@ -1,0 +1,180 @@
+{
+  "schema_version": 1,
+  "package": "AoE classroom ImageNet-1K initialization checkpoints",
+  "files": {
+    "lenet.pt": {
+      "model": "lenet",
+      "filename": "lenet.pt",
+      "size_bytes": 21992357,
+      "sha256": "205968c8cdbdb54cfe45da094cd44ce9a96a6f20076bc82112bbe1e0a874fc4c",
+      "source_kind": "local_custom_best_top1",
+      "original_path": "Biovision/imagenet/lenet_seed1102/checkpoints/best_top1.pt",
+      "original_url": null,
+      "source_size_bytes": 65956070,
+      "source_sha256": "a452fdac40dccc283c54035d334c797d5407f2c807bb579f1b885c15bf140b15",
+      "top1_percent": 4.404,
+      "epoch": 9,
+      "adaptation_notes": "Packaged state_dict keeps the source keys. At transfer time conv1.weight is expanded from RGB to the requested channels and fc3.{weight,bias} is replaced for the task. Epoch is the zero-based source epoch index."
+    },
+    "resnet18.pt": {
+      "model": "resnet18",
+      "filename": "resnet18.pt",
+      "size_bytes": 46857611,
+      "sha256": "e2321217d6d13a74f495a83c4df2957001371214f03f940b1b0d7d7a66cd5248",
+      "source_kind": "local_custom_best_top1",
+      "original_path": "Biovision/imagenet/resnet18_base/checkpoints/best_top1.pt",
+      "original_url": null,
+      "source_size_bytes": 140459291,
+      "source_sha256": "4def126798d749fe613ecfcf805226e7b0ce3b17e31f168619f79e1c8d672d94",
+      "top1_percent": 69.254,
+      "epoch": 89,
+      "adaptation_notes": "Packaged state_dict intentionally retains the source model. prefix because the course implementation wraps torchvision ResNet-18 as .model. At transfer time model.conv1.weight is expanded from RGB and model.fc.{weight,bias} is replaced. Epoch is zero-based."
+    },
+    "resnet50.pth": {
+      "model": "resnet50",
+      "filename": "resnet50.pth",
+      "size_bytes": 102540417,
+      "sha256": "11ad3fa62ca79e40addfd354a8ec4b7c75143b3038b8d2a807fbc68deab379ca",
+      "source_kind": "torchvision_official",
+      "original_path": "torch-cache/resnet50-11ad3fa6.pth",
+      "original_url": "https://download.pytorch.org/models/resnet50-11ad3fa6.pth",
+      "top1_percent": 80.858,
+      "epoch": null,
+      "torchvision_weights": "ResNet50_Weights.IMAGENET1K_V2",
+      "adaptation_notes": "Raw official torchvision state_dict, unchanged. At transfer time conv1.weight is expanded from RGB and fc.{weight,bias} is replaced; the packaged bytes remain immutable."
+    },
+    "vgg16_bn.pth": {
+      "model": "vgg16_bn",
+      "filename": "vgg16_bn.pth",
+      "size_bytes": 553507836,
+      "sha256": "6c64b3138f2f4fcb3bcc4cafde11619c4f440eb1631787e93a682fd88305888a",
+      "source_kind": "torchvision_official",
+      "original_path": "torch-cache/vgg16_bn-6c64b313.pth",
+      "original_url": "https://download.pytorch.org/models/vgg16_bn-6c64b313.pth",
+      "top1_percent": 73.36,
+      "epoch": null,
+      "torchvision_weights": "VGG16_BN_Weights.IMAGENET1K_V1",
+      "adaptation_notes": "Raw official torchvision state_dict, unchanged. At transfer time features.0.weight is expanded from RGB and classifier.6.{weight,bias} is replaced; the packaged bytes remain immutable."
+    },
+    "vgg19_bn.pth": {
+      "model": "vgg19_bn",
+      "filename": "vgg19_bn.pth",
+      "size_bytes": 574769405,
+      "sha256": "c79401a0cf3cb42714e4182f5868c7a6f4f4534f5df9e956e2bb2098de41cbb6",
+      "source_kind": "torchvision_official",
+      "original_path": "torch-cache/vgg19_bn-c79401a0.pth",
+      "original_url": "https://download.pytorch.org/models/vgg19_bn-c79401a0.pth",
+      "top1_percent": 74.218,
+      "epoch": null,
+      "torchvision_weights": "VGG19_BN_Weights.IMAGENET1K_V1",
+      "adaptation_notes": "Raw official torchvision state_dict, unchanged. At transfer time features.0.weight is expanded from RGB and classifier.6.{weight,bias} is replaced; the packaged bytes remain immutable."
+    },
+    "vit_b_16.pth": {
+      "model": "vit_b_16",
+      "filename": "vit_b_16.pth",
+      "size_bytes": 346328529,
+      "sha256": "c867db91d3e12c6cbadabb610d73c24a546bf82d8c03a9fea34f43a712ddb0e9",
+      "source_kind": "torchvision_official",
+      "original_path": "torch-cache/vit_b_16-c867db91.pth",
+      "original_url": "https://download.pytorch.org/models/vit_b_16-c867db91.pth",
+      "top1_percent": 81.072,
+      "epoch": null,
+      "torchvision_weights": "ViT_B_16_Weights.IMAGENET1K_V1",
+      "adaptation_notes": "Raw official torchvision state_dict, unchanged. At transfer time conv_proj.weight is expanded from RGB and heads.head.{weight,bias} is replaced; the packaged bytes remain immutable."
+    },
+    "vit_l_16.pth": {
+      "model": "vit_l_16",
+      "filename": "vit_l_16.pth",
+      "size_bytes": 1217421105,
+      "sha256": "852ce7e34542f58340db2f365b2d9516ad27b8a75f229da25ffb75e6399ef1b2",
+      "source_kind": "torchvision_official",
+      "original_path": "torch-cache/vit_l_16-852ce7e3.pth",
+      "original_url": "https://download.pytorch.org/models/vit_l_16-852ce7e3.pth",
+      "top1_percent": 79.662,
+      "epoch": null,
+      "torchvision_weights": "ViT_L_16_Weights.IMAGENET1K_V1",
+      "adaptation_notes": "Raw official torchvision state_dict, unchanged. At transfer time conv_proj.weight is expanded from RGB and heads.head.{weight,bias} is replaced; the packaged bytes remain immutable."
+    },
+    "flyvision_base.pt": {
+      "model": "flyvision_base",
+      "filename": "flyvision_base.pt",
+      "size_bytes": 7385317,
+      "sha256": "654658d034e98bb214a9223020d8dfcdf66d6b4f260d0befd2cfaf55f6ee4725",
+      "source_kind": "local_custom_best_top1",
+      "original_path": "Biovision/imagenet/flyvision_base/checkpoints/best_top1.pt",
+      "original_url": null,
+      "source_size_bytes": 22147231,
+      "source_sha256": "718d4a022758b49dde7a6c69729d7e73959bbefda55b04cb9f942a9139e6c293",
+      "top1_percent": 60.794,
+      "epoch": 84,
+      "adaptation_notes": "Packaged state_dict keeps the source base-preset keys. At transfer time stem.on_conv.0.weight and stem.off_conv.0.weight are expanded from RGB and classifier.{weight,bias} is replaced. Epoch is zero-based."
+    },
+    "flyvision_large.pt": {
+      "model": "flyvision_large",
+      "filename": "flyvision_large.pt",
+      "size_bytes": 106148371,
+      "sha256": "e1d80a721cfda386735d123289c004794124ead8f29328c8cfcf2c3b24265009",
+      "source_kind": "local_custom_best_top1",
+      "original_path": "Biovision/imagenet/flyvision_large_local_k7_lowfreq_blocks-2-2-2-2/checkpoints/best_top1.pt",
+      "original_url": null,
+      "source_size_bytes": 318452075,
+      "source_sha256": "194ba25d03ea2d00f83c5870389e684281218375a17cb0bc641a525b4bad8e75",
+      "top1_percent": 74.898,
+      "epoch": 84,
+      "adaptation_notes": "Canonical large preset with local kernel-7 surround, preserved low-frequency branch, and stage_blocks=[2,2,2,2]. Packaged state_dict keeps all source keys. At transfer time stem.on_conv.0.weight, stem.off_conv.0.weight, and stem.low_frequency_conv.weight are expanded from RGB and classifier.{weight,bias} is replaced. Epoch is zero-based."
+    }
+  },
+  "models": {
+    "mlp": {
+      "available": false,
+      "fresh_only": true,
+      "filename": null,
+      "reason": "No compatible ImageNet source checkpoint exists; MLP must use fresh initialization."
+    },
+    "lenet": {
+      "available": true,
+      "fresh_only": false,
+      "filename": "lenet.pt"
+    },
+    "resnet18": {
+      "available": true,
+      "fresh_only": false,
+      "filename": "resnet18.pt"
+    },
+    "resnet50": {
+      "available": true,
+      "fresh_only": false,
+      "filename": "resnet50.pth"
+    },
+    "vgg16_bn": {
+      "available": true,
+      "fresh_only": false,
+      "filename": "vgg16_bn.pth"
+    },
+    "vgg19_bn": {
+      "available": true,
+      "fresh_only": false,
+      "filename": "vgg19_bn.pth"
+    },
+    "vit_b_16": {
+      "available": true,
+      "fresh_only": false,
+      "filename": "vit_b_16.pth"
+    },
+    "vit_l_16": {
+      "available": true,
+      "fresh_only": false,
+      "filename": "vit_l_16.pth"
+    },
+    "flyvision_base": {
+      "available": true,
+      "fresh_only": false,
+      "filename": "flyvision_base.pt"
+    },
+    "flyvision_large": {
+      "available": true,
+      "fresh_only": false,
+      "filename": "flyvision_large.pt"
+    }
+  }
+}
