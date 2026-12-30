@@ -1,0 +1,25 @@
+# Local environments and notebook caches
+.DS_Store
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Course data and generated training artifacts
+AoE_Dataset/
+AD/
+AoE_Outputs/
+model_outputs/
+*.npy
+*.npz
+*.nii
+*.nii.gz
+*.pt
+*.pth
+*.ckpt
+*.csv
+*.zip
+dataset_info.json
+.env
+.env.*
